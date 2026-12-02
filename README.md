@@ -122,11 +122,9 @@
 | Project | Highlights & Impact | Tech Stack | Links |
 | :--- | :--- | :--- | :---: |
 | **Vaulta** *(Smart Expense Tracker)* | Offline-first personal finance & bill-splitting Android app published on Google Play Console with two-way cloud sync, shared credit/owe tracking, and annual/monthly recaps. | `Kotlin` `Jetpack Compose` `MVVM` `Supabase` `PostgreSQL` `Room` | [GitHub](https://github.com/winblader) |
-| **Sup** | Real-time Android messaging application featuring instant chat sync, authentication, and modern Material 3 UI. | `Kotlin` `Jetpack Compose` `MVVM` `Firebase` | [GitHub](https://github.com/winblader) |
-| **RoadGuard** | Intelligent vehicle breakdown diagnosis system selected for KSCST and accepted as an **IEEE ICEMCSI 2026** conference paper. | `Android` `Kotlin` `Diagnostics` `Cloud` | [GitHub](https://github.com/winblader) |
-| **EduMantra** | Full-stack proctor management web platform streamlining student mentoring, attendance, and academic records. | `React.js` `Tailwind CSS` `Express.js` `MongoDB` | [GitHub](https://github.com/winblader) |
 | **Taskify** | Native daily goal and productivity tracker built with local relational persistence. | `Java` `Android XML` `SQLite` | [GitHub](https://github.com/winblader) |
-
+| **Sup** | Real-time Android messaging application featuring instant chat sync, authentication, and modern Material 3 UI. | `Kotlin` `Jetpack Compose` `MVVM` `Firebase` | [GitHub](https://github.com/winblader) |
+| **EduMantra** | Full-stack proctor management web platform streamlining student mentoring, attendance, and academic records. | `React.js` `Tailwind CSS` `Express.js` `MongoDB` | [GitHub](https://github.com/winblader) |
 ---
 
 ## 📊 GitHub Analytics
