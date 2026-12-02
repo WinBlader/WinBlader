@@ -47,10 +47,9 @@
 
 - 🎓 **Education:** B.E. in Computer Science & Engineering — *Dayananda Sagar College of Engineering, Bengaluru*
 - 📱 **Core Focus:** Native Android application engineering with **Kotlin & Jetpack Compose**
-- 🏗️ **Architecture:** Strict practitioner of **Clean Architecture, MVVM & Offline-First Sync**
-- 🚀 **Production Experience:** Published developer on **Google Play Console** (`Vaulta`) & IEEE conference research co-author (`RoadGuard`)
+- 🏗️ **Architecture:** Strict practitioner of **Clean Architecture, MVVM**
+- 🚀 **Production Experience:** Published developer on **Google Play Console** (`Vaulta - Smart Expense Tracker`)
 - 🧩 **Problem Solving:** Practicing Data Structures & Algorithms in **C++** on [LeetCode](https://leetcode.com/u/Waleed_Wani/)
-- 🌱 **Current Focus:** Two-way cloud sync engines, PostgreSQL/Supabase backends, and scalable multi-module Android architectures
 
 📫 **Reach Out:** [waleedwani9@gmail.com](mailto:waleedwani9@gmail.com)  
 🌐 **Portfolio:** [waleedwani.vercel.app](https://waleedwani.vercel.app/)
